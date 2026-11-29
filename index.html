@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIGG BUFFALO (PTY) LTD | Building Excellence. Engineering Tomorrow.</title>
+  <meta name="description" content="BIGG BUFFALO (PTY) LTD — Construction, Building and Civil Engineering in Mkhuhlu, 1246, South Africa." />
+
+  <!-- Luxury Editorial & Architectural Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Space Grotesk', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0A0B0E',
+            slateDark: '#12141A',
+            copper: '#F97316',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* ==========================================================================
+       ULTRA-REFINED ARCHITECTURAL LUXURY DESIGN SYSTEM
+       ========================================================================== */
+    :root {
+      --bg-page: #F7F7F5;
+      --bg-card: rgba(255, 255, 255, 0.85);
+      --text-main: #0E1015;
+      --text-muted: #5A606E;
+      --border-line: rgba(14, 16, 21, 0.09);
+      --veil: rgba(247, 247, 245, 0.90);
+    }
+
+    html.dark {
+      --bg-page: #090A0D;
+      --bg-card: rgba(18, 20, 26, 0.78);
+      --text-main: #F4F5F7;
+      --text-muted: #9CA3AF;
+      --border-line: rgba(255, 255, 255, 0.09);
+      --veil: rgba(9, 10, 13, 0.88);
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+      transition: background-color 0.45s ease, color 0.45s ease;
+    }
+
+    /* ==========================================================================
+       4-PHOTOGRAPH CONTINUOUS AMBIENT BACKGROUND ENGINE
+       ========================================================================== */
+    #ambient-stage {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      overflow: hidden;
+      pointer-events: none;
+      background: #090A0D;
+    }
+
+    .ambient-slide {
+      position: absolute;
+      inset: -3%;
+      width: 106%;
+      height: 106%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity 2.6s ease-in-out;
+      will-change: opacity, transform;
+    }
+
+    .ambient-slide.active {
+      opacity: 1;
+      animation: slowLuxuryPan 18s ease-in-out forwards;
+    }
+
+    @keyframes slowLuxuryPan {
+      0% { transform: scale(1.01) translate3d(-0.8%, -0.5%, 0); }
+      100% { transform: scale(1.08) translate3d(0.8%, 0.5%, 0); }
+    }
+
+    #ambient-veil {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background: var(--veil);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      transition: background 0.45s ease;
+    }
+
+    /* Sleek Glass Panels */
+    .luxury-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-line);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .luxury-panel:hover {
+      border-color: rgba(249, 115, 22, 0.5);
+      transform: translateY(-3px);
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Subtle Entrance Motion */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .fade-up.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Accordion */
+    .acc-body {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s ease;
+    }
+    .acc-item.open .acc-body {
+      grid-template-rows: 1fr;
+    }
+    .acc-inner {
+      overflow: hidden;
+    }
+    .acc-item.open .acc-icon {
+      transform: rotate(45deg);
+      color: #F97316;
+    }
+
+    /* WhatsApp Floating Pulse */
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+      70% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+    .wa-btn {
+      animation: pulseRing 2.5s infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-orange-500 selection:text-white">
+
+  <!-- ==========================================================================
+       STRICTLY ONLY FOUR (4) UNIQUE PHOTOGRAPHS ACROSS THE ENTIRE WEBSITE
+       ========================================================================== -->
+  <div id="ambient-stage" aria-hidden="true">
+    <!-- PHOTO 1: HERO & ARCHITECTURAL CONSTRUCTION -->
+    <div class="ambient-slide active" style="background-image: url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=85');"></div>
+    <!-- PHOTO 2: BUILDING CONSTRUCTION (Pexels Photo 29257600 by Maren Ferraro) -->
+    <div class="ambient-slide" style="background-image: url('https://images.pexels.com/photos/29257600/pexels-photo-29257600.jpeg?auto=compress&cs=tinysrgb&w=1920');"></div>
+    <!-- PHOTO 3: CIVIL & CONCRETE (Pexels Photo 6034140 by CONSTRUCCIÓN TOTAL) -->
+    <div class="ambient-slide" style="background-image: url('https://images.pexels.com/photos/6034140/pexels-photo-6034140.jpeg?auto=compress&cs=tinysrgb&w=1920');"></div>
+    <!-- PHOTO 4: LUXURY INTERIOR RENOVATION & FINISHING -->
+    <div class="ambient-slide" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=85');"></div>
+  </div>
+  <div id="ambient-veil" aria-hidden="true"></div>
+
+  <!-- ==========================================================================
+       MINIMALIST EXECUTIVE NAVIGATION
+       ========================================================================== -->
+  <header class="fixed top-0 inset-x-0 z-50 backdrop-blur-xl bg-obsidian/80 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <!-- Brand -->
+      <a href="#home" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-orange-500 to-orange-600 flex items-center justify-center shadow-lg shadow-orange-500/20">
+          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="block font-display font-bold text-white tracking-wider text-base sm:text-lg leading-none">
+            BIGG BUFFALO <span class="text-orange-500">(PTY) LTD</span>
+          </span>
+          <span class="block text-[10px] tracking-[0.2em] text-gray-400 uppercase mt-1">
+            Mkhuhlu • South Africa
+          </span>
+        </div>
+      </a>
+
+      <!-- Clean Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8 text-xs font-medium uppercase tracking-[0.18em] text-gray-300">
+        <a href="#about" class="hover:text-orange-400 transition-colors">About</a>
+        <a href="#services" class="hover:text-orange-400 transition-colors">Services</a>
+        <a href="#showcase" class="hover:text-orange-400 transition-colors">Work</a>
+        <a href="#faq" class="hover:text-orange-400 transition-colors">FAQ</a>
+        <a href="#contact" class="hover:text-orange-400 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-3">
+        <!-- Day/Night Switch -->
+        <button id="theme-btn" type="button" aria-label="Switch Theme"
+          class="p-2.5 rounded-xl border border-white/15 bg-white/5 hover:bg-white/15 text-gray-200 transition-all">
+          <svg id="sun-icon" class="w-4 h-4 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" stroke-linecap="round"/>
+          </svg>
+          <svg id="moon-icon" class="w-4 h-4 text-orange-500 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <a href="#quotation" class="hidden sm:inline-flex items-center px-5 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-xs font-semibold uppercase tracking-widest shadow-lg shadow-orange-500/25 transition-all">
+          Get a Quote
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button id="menu-toggle" type="button" aria-label="Menu" class="md:hidden p-2.5 rounded-xl border border-white/15 text-white">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="hidden md:hidden bg-obsidian/95 border-b border-white/10 px-6 py-5 space-y-3">
+      <div class="grid grid-cols-2 gap-2.5 text-xs font-semibold uppercase tracking-widest text-gray-200">
+        <a href="#about" class="drawer-link p-3 rounded-xl bg-white/5">About</a>
+        <a href="#services" class="drawer-link p-3 rounded-xl bg-white/5">Services</a>
+        <a href="#showcase" class="drawer-link p-3 rounded-xl bg-white/5">Work</a>
+        <a href="#faq" class="drawer-link p-3 rounded-xl bg-white/5">FAQ</a>
+        <a href="#contact" class="drawer-link p-3 rounded-xl bg-white/5">Contact</a>
+        <a href="#quotation" class="drawer-link p-3 rounded-xl bg-orange-500 text-white text-center">Quotation</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       1. HERO SECTION — SLEEK, HIGH-IMPACT ARCHITECTURAL OPENING
+       ========================================================================== -->
+  <section id="home" class="relative min-h-screen flex items-center pt-28 pb-20">
+    <!-- Uses Photo #1 cleanly with refined dark architectural gradient -->
+    <div class="absolute inset-0 bg-gradient-to-r from-obsidian/95 via-obsidian/80 to-obsidian/45 pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 w-full">
+      <div class="max-w-3xl">
+        <!-- Verified Badge -->
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-md mb-8">
+          <span class="w-2 h-2 rounded-full bg-orange-500"></span>
+          <span class="text-xs font-medium tracking-widest text-gray-200 uppercase">
+            Building Excellence. Engineering Tomorrow.
+          </span>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="font-display font-bold text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-[1.06]">
+          WE BUILD THE FUTURE. <br />
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">
+            YOU BUILD YOUR DREAMS.
+          </span>
+        </h1>
+
+        <!-- Concise Subheadline -->
+        <p class="mt-6 text-lg sm:text-xl text-gray-300 font-light leading-relaxed max-w-xl">
+          Excellence in Construction. Strength in Every Foundation. Delivering quality building, civil engineering, and structural solutions in Mkhuhlu, South Africa.
+        </p>
+
+        <!-- Dual Action Buttons -->
+        <div class="mt-10 flex flex-col sm:flex-row gap-4">
+          <a href="#services" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-semibold text-xs uppercase tracking-widest shadow-xl shadow-orange-500/25 transition-all">
+            <span>Explore Services</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#quotation" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 backdrop-blur-md font-semibold text-xs uppercase tracking-widest transition-all">
+            <span>Request a Quotation</span>
+          </a>
+        </div>
+
+        <!-- Clean Trust Bar -->
+        <div class="mt-14 pt-8 border-t border-white/15 flex flex-wrap items-center gap-8 text-xs text-gray-300">
+          <div class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-amber-400 fill-amber-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <span class="font-semibold text-white">5.0/5</span>
+            <span>(1 Google Review)</span>
+          </div>
+          <span class="text-white/20">•</span>
+          <div>Mkhuhlu, 1246, South Africa</div>
+          <span class="text-white/20">•</span>
+          <a href="tel:0727268348" class="text-orange-400 font-semibold hover:underline">072 726 8348</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       2. ABOUT US — STREAMLINED EXECUTIVE OVERVIEW
+       ========================================================================== -->
+  <section id="about" class="py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Photo (#1 reused cleanly) -->
+        <div class="lg:col-span-5 fade-up">
+          <div class="relative rounded-3xl overflow-hidden border border-white/15 shadow-2xl">
+            <img
+              src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1000&q=85"
+              alt="BIGG BUFFALO Construction Overview"
+              class="w-full h-[420px] object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent flex items-end p-7">
+              <div>
+                <span class="text-[11px] uppercase tracking-widest text-orange-400 font-semibold">Illustrative Imagery</span>
+                <p class="font-display font-bold text-white text-lg mt-0.5">Building Strong Foundations. Creating Lasting Structures.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Concise Corporate Pillars -->
+        <div class="lg:col-span-7 fade-up">
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-orange-500">About BIGG BUFFALO (PTY) LTD</span>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-tight mt-3 leading-tight">
+            Building With Purpose. <br />
+            <span class="text-orange-500">Constructing With Excellence.</span>
+          </h2>
+          <p class="mt-5 text-base opacity-80 leading-relaxed max-w-2xl">
+            Based in <strong>Mkhuhlu, 1246, South Africa</strong>, BIGG BUFFALO (PTY) LTD delivers dependable building construction, civil engineering, structural works, and property renovations built around precision and lasting value.
+          </p>
+
+          <!-- 4 Crisp Pillar Cards -->
+          <div class="mt-8 grid sm:grid-cols-2 gap-4">
+            <div class="luxury-panel rounded-2xl p-6">
+              <h3 class="font-display font-bold text-base uppercase text-orange-500">Our Vision</h3>
+              <p class="mt-2 text-sm opacity-80 leading-relaxed">
+                To contribute to stronger communities through quality construction and lasting infrastructure.
+              </p>
+            </div>
+
+            <div class="luxury-panel rounded-2xl p-6">
+              <h3 class="font-display font-bold text-base uppercase text-orange-500">Our Mission</h3>
+              <p class="mt-2 text-sm opacity-80 leading-relaxed">
+                To approach every project with professionalism, attention to detail, and uncompromising quality.
+              </p>
+            </div>
+
+            <div class="luxury-panel rounded-2xl p-6 sm:col-span-2">
+              <h3 class="font-display font-bold text-base uppercase text-orange-500">Core Values</h3>
+              <div class="mt-3 flex flex-wrap gap-2 text-xs font-medium">
+                <span class="px-3 py-1.5 rounded-lg bg-orange-500/10 border border-orange-500/20">Quality Workmanship</span>
+                <span class="px-3 py-1.5 rounded-lg bg-orange-500/10 border border-orange-500/20">Professionalism</span>
+                <span class="px-3 py-1.5 rounded-lg bg-orange-500/10 border border-orange-500/20">Integrity</span>
+                <span class="px-3 py-1.5 rounded-lg bg-orange-500/10 border border-orange-500/20">Reliability</span>
+                <span class="px-3 py-1.5 rounded-lg bg-orange-500/10 border border-orange-500/20">Safety Awareness</span>
+                <span class="px-3 py-1.5 rounded-lg bg-orange-500/10 border border-orange-500/20">Customer Satisfaction</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3. SERVICES — CLEAN INTERACTIVE DIVISION EXPLORER (ZERO CLUTTER)
+       ========================================================================== -->
+  <section id="services" class="py-24 sm:py-32 border-t border-current/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 fade-up">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-orange-500">What We Do</span>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-tight mt-2">
+            Construction <span class="text-orange-500">Capabilities</span>
+          </h2>
+        </div>
+        <p class="text-sm opacity-75 max-w-md">
+          Select a division below to inspect our confirmed building, civil, renovation, and structural services.
+        </p>
+      </div>
+
+      <!-- Interactive Division Selector Pills -->
+      <div class="mt-10 flex flex-wrap gap-2.5 fade-up" id="division-tabs">
+        <button type="button" data-div="building" class="div-pill active px-5 py-3 rounded-xl text-xs font-semibold uppercase tracking-wider bg-orange-500 text-white shadow-lg shadow-orange-500/20 transition-all">
+          Building &amp; Construction
+        </button>
+        <button type="button" data-div="civil" class="div-pill px-5 py-3 rounded-xl text-xs font-semibold uppercase tracking-wider luxury-panel transition-all">
+          Civil &amp; Concrete
+        </button>
+        <button type="button" data-div="renovations" class="div-pill px-5 py-3 rounded-xl text-xs font-semibold uppercase tracking-wider luxury-panel transition-all">
+          Renovations &amp; Remodelling
+        </button>
+        <button type="button" data-div="roofing" class="div-pill px-5 py-3 rounded-xl text-xs font-semibold uppercase tracking-wider luxury-panel transition-all">
+          Roofing &amp; Structural
+        </button>
+        <button type="button" data-div="plumbing" class="div-pill px-5 py-3 rounded-xl text-xs font-semibold uppercase tracking-wider luxury-panel transition-all">
+          Plumbing &amp; Maintenance
+        </button>
+        <button type="button" data-div="support" class="div-pill px-5 py-3 rounded-xl text-xs font-semibold uppercase tracking-wider luxury-panel transition-all">
+          Specialised Support
+        </button>
+      </div>
+
+      <!-- Active Division Spotlight Card (Clean, Spacious, Uncluttered) -->
+      <div id="division-display" class="mt-8 luxury-panel rounded-3xl p-8 sm:p-12 fade-up">
+        <!-- Populated dynamically via JS with all verified services cleanly grouped -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. SHOWCASE — STRICTLY USING THE 4 APPROVED PHOTOGRAPHS
+       ========================================================================== -->
+  <section id="showcase" class="py-24 sm:py-32 border-t border-current/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 fade-up">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-orange-500">Disciplines</span>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-tight mt-2">
+            Built For <span class="text-orange-500">Lasting Strength</span>
+          </h2>
+        </div>
+        <span class="text-xs opacity-65">All photography shown is illustrative of our core service areas.</span>
+      </div>
+
+      <!-- 4 Clean Architectural Cards (1 per approved photo) -->
+      <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Photo 1 -->
+        <div class="luxury-panel rounded-2xl overflow-hidden group fade-up">
+          <div class="relative h-64 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=85" alt="Illustrative Structural Works" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-obsidian/80 text-[10px] uppercase tracking-wider text-orange-400">Illustrative</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-lg">Structural &amp; Roofing</h3>
+            <p class="mt-1.5 text-xs opacity-75 leading-relaxed">Steel structures, roof installations, foundation repairs, decks, and patios.</p>
+          </div>
+        </div>
+
+        <!-- Photo 2: Building Construction (Photo by Maren Ferraro from Pexels) -->
+        <div class="luxury-panel rounded-2xl overflow-hidden group fade-up">
+          <div class="relative h-64 overflow-hidden">
+            <img src="https://images.pexels.com/photos/29257600/pexels-photo-29257600.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Illustrative Building Construction - Photo by Maren Ferraro" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-obsidian/80 text-[10px] uppercase tracking-wider text-orange-400">Illustrative</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-lg">Building Construction</h3>
+            <p class="mt-1.5 text-xs opacity-75 leading-relaxed">New residential, commercial, custom homes, and steel/metal buildings.</p>
+          </div>
+        </div>
+
+        <!-- Photo 3: Civil & Concrete (Photo by CONSTRUCCIÓN TOTAL from Pexels) -->
+        <div class="luxury-panel rounded-2xl overflow-hidden group fade-up">
+          <div class="relative h-64 overflow-hidden">
+            <img src="https://images.pexels.com/photos/6034140/pexels-photo-6034140.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Illustrative Civil & Concrete - Photo by CONSTRUCCIÓN TOTAL" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-obsidian/80 text-[10px] uppercase tracking-wider text-orange-400">Illustrative</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-lg">Civil &amp; Concrete</h3>
+            <p class="mt-1.5 text-xs opacity-75 leading-relaxed">Road construction, concrete pouring, slab foundations, and site excavation.</p>
+          </div>
+        </div>
+
+        <!-- Photo 4 -->
+        <div class="luxury-panel rounded-2xl overflow-hidden group fade-up">
+          <div class="relative h-64 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Illustrative Renovations and Tiling" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-obsidian/80 text-[10px] uppercase tracking-wider text-orange-400">Illustrative</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-lg">Renovations &amp; Tiling</h3>
+            <p class="mt-1.5 text-xs opacity-75 leading-relaxed">Kitchen and bathroom remodelling, floor fitting, tiling, and refurbishments.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact Client Expectations & Verified Rating Strip -->
+      <div class="mt-14 luxury-panel rounded-3xl p-8 sm:p-10 fade-up">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-8 border-b border-current/10">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-orange-500">Reputation &amp; Standards</span>
+            <h3 class="font-display font-bold text-2xl sm:text-3xl mt-1">Trust Built on Quality</h3>
+          </div>
+          <div class="flex items-center gap-3 px-4 py-2.5 rounded-xl bg-orange-500/10 border border-orange-500/25">
+            <span class="text-amber-400 text-base">★★★★★</span>
+            <span class="font-display font-bold text-sm">5.0/5 — 1 Google review</span>
+          </div>
+        </div>
+
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div class="p-5 rounded-2xl bg-current/[0.03]">
+            <p class="text-sm italic opacity-85 leading-relaxed">"Professional construction workmanship and attention to detail are important when choosing a construction partner. Quality should always come first."</p>
+            <div class="mt-4 text-xs font-semibold text-orange-500">— Sample South African Property Owner (Illustrative)</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-current/[0.03]">
+            <p class="text-sm italic opacity-85 leading-relaxed">"Construction requires commitment, good communication, and a professional approach. These are the qualities we value in a building partner."</p>
+            <div class="mt-4 text-xs font-semibold text-orange-500">— Sample South African Business Client (Illustrative)</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-current/[0.03]">
+            <p class="text-sm italic opacity-85 leading-relaxed">"From building improvements to property development, finding a reliable construction partner makes a difference."</p>
+            <div class="mt-4 text-xs font-semibold text-orange-500">— Sample South African Entrepreneur (Illustrative)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. COMPACT FAQ ACCORDION
+       ========================================================================== -->
+  <section id="faq" class="py-24 sm:py-32 border-t border-current/10">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8">
+      <div class="text-center fade-up">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-orange-500">Quick Answers</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight mt-2">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="mt-10 space-y-3 fade-up" id="faq-list">
+        <div class="acc-item luxury-panel rounded-2xl open">
+          <button type="button" class="acc-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-semibold text-sm sm:text-base">
+            <span>What construction services does BIGG BUFFALO (PTY) LTD offer?</span>
+            <span class="acc-icon text-xl transition-transform duration-300 text-orange-500">+</span>
+          </button>
+          <div class="acc-body">
+            <div class="acc-inner px-6 pb-5 text-sm opacity-80 leading-relaxed">
+              We provide Building &amp; Construction, Civil Engineering &amp; Concrete, Renovations &amp; Remodelling, Roofing &amp; Structural Work, Plumbing &amp; Property Maintenance, and Specialised Construction Support.
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item luxury-panel rounded-2xl">
+          <button type="button" class="acc-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-semibold text-sm sm:text-base">
+            <span>Do you handle both residential and commercial construction?</span>
+            <span class="acc-icon text-xl transition-transform duration-300">+</span>
+          </button>
+          <div class="acc-body">
+            <div class="acc-inner px-6 pb-5 text-sm opacity-80 leading-relaxed">
+              Yes. We undertake residential construction, custom homes, additions, commercial building construction, and steel/metal buildings. Contact us on 072 726 8348 to confirm project availability.
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item luxury-panel rounded-2xl">
+          <button type="button" class="acc-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-semibold text-sm sm:text-base">
+            <span>Do you offer renovations, tiling, flooring, road, and concrete work?</span>
+            <span class="acc-icon text-xl transition-transform duration-300">+</span>
+          </button>
+          <div class="acc-body">
+            <div class="acc-inner px-6 pb-5 text-sm opacity-80 leading-relaxed">
+              Yes. We handle kitchen and bathroom remodelling, tile installation, floor fitting, road construction, concrete pouring, slab foundations, and site excavation.
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item luxury-panel rounded-2xl">
+          <button type="button" class="acc-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-semibold text-sm sm:text-base">
+            <span>Where are you located and how do I request a quotation?</span>
+            <span class="acc-icon text-xl transition-transform duration-300">+</span>
+          </button>
+          <div class="acc-body">
+            <div class="acc-inner px-6 pb-5 text-sm opacity-80 leading-relaxed">
+              We are located in <strong>Mkhuhlu, 1246, South Africa</strong>. Complete the quotation form below to send your enquiry via WhatsApp, or call us directly on <strong>072 726 8348</strong>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. QUOTATION & CONTACT SECTION
+       ========================================================================== -->
+  <section id="quotation" class="py-24 sm:py-32 border-t border-current/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-10">
+        
+        <!-- Sleek Quotation Form -->
+        <div class="lg:col-span-7 luxury-panel rounded-3xl p-8 sm:p-10 fade-up">
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-orange-500">Start Your Project</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl mt-2">Let's Build Something Extraordinary.</h2>
+
+          <form id="quote-form" class="mt-8 space-y-4" novalidate>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="qName" class="block text-xs font-medium uppercase tracking-wider mb-1.5 opacity-80">Full Name *</label>
+                <input type="text" id="qName" required placeholder="Your full name"
+                  class="w-full px-4 py-3 rounded-xl bg-black/5 dark:bg-white/5 border border-current/15 focus:border-orange-500 focus:outline-none text-sm" />
+              </div>
+              <div>
+                <label for="qCompany" class="block text-xs font-medium uppercase tracking-wider mb-1.5 opacity-80">Company (Optional)</label>
+                <input type="text" id="qCompany" placeholder="Company name"
+                  class="w-full px-4 py-3 rounded-xl bg-black/5 dark:bg-white/5 border border-current/15 focus:border-orange-500 focus:outline-none text-sm" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="qPhone" class="block text-xs font-medium uppercase tracking-wider mb-1.5 opacity-80">Contact Number *</label>
+                <input type="tel" id="qPhone" required placeholder="072 000 0000"
+                  class="w-full px-4 py-3 rounded-xl bg-black/5 dark:bg-white/5 border border-current/15 focus:border-orange-500 focus:outline-none text-sm" />
+              </div>
+              <div>
+                <label for="qEmail" class="block text-xs font-medium uppercase tracking-wider mb-1.5 opacity-80">Email Address *</label>
+                <input type="email" id="qEmail" required placeholder="you@example.co.za"
+                  class="w-full px-4 py-3 rounded-xl bg-black/5 dark:bg-white/5 border border-current/15 focus:border-orange-500 focus:outline-none text-sm" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="qType" class="block text-xs font-medium uppercase tracking-wider mb-1.5 opacity-80">Project Type *</label>
+                <select id="qType" required
+                  class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slateDark border border-current/15 focus:border-orange-500 focus:outline-none text-sm">
+                  <option value="">Select division...</option>
+                  <option value="Building & Construction">Building &amp; Construction</option>
+                  <option value="Civil Engineering & Concrete">Civil Engineering &amp; Concrete</option>
+                  <option value="Renovations & Remodelling">Renovations &amp; Remodelling</option>
+                  <option value="Roofing & Structural Work">Roofing &amp; Structural Work</option>
+                  <option value="Plumbing & Property Maintenance">Plumbing &amp; Property Maintenance</option>
+                  <option value="Specialised Construction Support">Specialised Construction Support</option>
+                </select>
+              </div>
+              <div>
+                <label for="qLocation" class="block text-xs font-medium uppercase tracking-wider mb-1.5 opacity-80">Project Location *</label>
+                <input type="text" id="qLocation" required placeholder="e.g. Mkhuhlu"
+                  class="w-full px-4 py-3 rounded-xl bg-black/5 dark:bg-white/5 border border-current/15 focus:border-orange-500 focus:outline-none text-sm" />
+              </div>
+            </div>
+
+            <div>
+              <label for="qBudget" class="block text-xs font-medium uppercase tracking-wider mb-1.5 opacity-80">Estimated Budget (Optional)</label>
+              <input type="text" id="qBudget" placeholder="Optional budget estimate"
+                class="w-full px-4 py-3 rounded-xl bg-black/5 dark:bg-white/5 border border-current/15 focus:border-orange-500 focus:outline-none text-sm" />
+            </div>
+
+            <div>
+              <label for="qDesc" class="block text-xs font-medium uppercase tracking-wider mb-1.5 opacity-80">Project Description *</label>
+              <textarea id="qDesc" rows="3" required placeholder="Briefly describe your construction requirements..."
+                class="w-full px-4 py-3 rounded-xl bg-black/5 dark:bg-white/5 border border-current/15 focus:border-orange-500 focus:outline-none text-sm"></textarea>
+            </div>
+
+            <p id="form-error" class="hidden text-xs text-red-500 font-medium">Please complete all required fields (*) with a valid email address.</p>
+
+            <button type="submit" class="w-full py-4 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-semibold text-xs uppercase tracking-widest shadow-lg shadow-orange-500/25 transition-all">
+              Request Your Quotation
+            </button>
+          </form>
+
+          <!-- Honest Submission Handoff -->
+          <div id="form-result" class="hidden mt-6 p-5 rounded-2xl bg-emerald-500/10 border border-emerald-500/30">
+            <p class="text-xs sm:text-sm leading-relaxed">
+              <strong>Quotation Brief Ready:</strong> This website does not auto-send emails directly. Click below to send your formatted enquiry straight to <strong>BIGG BUFFALO (PTY) LTD</strong> on WhatsApp, or copy the text.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-3">
+              <a id="wa-quote-link" href="https://wa.me/27727268348" target="_blank" rel="noopener noreferrer"
+                class="px-5 py-2.5 rounded-xl bg-[#25D366] text-white text-xs font-bold uppercase tracking-wider">
+                Send via WhatsApp
+              </a>
+              <button type="button" id="copy-btn" class="px-5 py-2.5 rounded-xl border border-current/20 text-xs font-bold uppercase tracking-wider">
+                Copy Summary
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Contact & Google Map -->
+        <div id="contact" class="lg:col-span-5 space-y-6 fade-up">
+          <div class="luxury-panel rounded-3xl p-8">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-orange-500">Contact Details</span>
+            <h3 class="font-display font-bold text-2xl mt-2">BIGG BUFFALO (PTY) LTD</h3>
+            <p class="text-sm opacity-75 mt-1">Building Strong Foundations. Creating Lasting Structures.</p>
+
+            <div class="mt-6 space-y-4 text-sm">
+              <div>
+                <span class="text-xs uppercase tracking-wider opacity-60 block">Location</span>
+                <p class="font-semibold text-base mt-0.5">Mkhuhlu, 1246, South Africa</p>
+              </div>
+              <div>
+                <span class="text-xs uppercase tracking-wider opacity-60 block">Telephone</span>
+                <a href="tel:0727268348" class="font-display font-bold text-xl text-orange-500 hover:underline mt-0.5 inline-block">072 726 8348</a>
+              </div>
+              <div>
+                <span class="text-xs uppercase tracking-wider opacity-60 block">WhatsApp</span>
+                <a href="https://wa.me/27727268348?text=Hello%20BIGG%20BUFFALO%20(PTY)%20LTD.%20I%20would%20like%20to%20enquire%20about%20your%20construction%20services%20and%20request%20a%20quotation."
+                  target="_blank" rel="noopener noreferrer" class="font-semibold text-[#25D366] hover:underline mt-0.5 inline-block">
+                  Message 072 726 8348 on WhatsApp ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Clean Google Map -->
+          <div class="luxury-panel rounded-3xl overflow-hidden p-2">
+            <iframe
+              title="BIGG BUFFALO (PTY) LTD - Mkhuhlu, 1246, South Africa"
+              src="https://maps.google.com/maps?q=Mkhuhlu%2C%201246%2C%20South%20Africa&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-64 rounded-2xl border-0"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       7. SLEEK CORPORATE FOOTER
+       ========================================================================== -->
+  <footer class="bg-obsidian text-white border-t border-white/10 py-14">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-white/10">
+        <div>
+          <span class="font-display font-bold text-xl tracking-wider uppercase">
+            BIGG BUFFALO <span class="text-orange-500">(PTY) LTD</span>
+          </span>
+          <p class="text-sm text-gray-400 mt-1">Building Strong Foundations. Creating Lasting Structures.</p>
+        </div>
+
+        <nav class="flex flex-wrap gap-6 text-xs uppercase tracking-widest text-gray-300">
+          <a href="#home" class="hover:text-orange-400">Home</a>
+          <a href="#about" class="hover:text-orange-400">About</a>
+          <a href="#services" class="hover:text-orange-400">Services</a>
+          <a href="#showcase" class="hover:text-orange-400">Work</a>
+          <a href="#faq" class="hover:text-orange-400">FAQs</a>
+          <a href="#contact" class="hover:text-orange-400">Contact</a>
+        </nav>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+        <p>© 2026 BIGG BUFFALO (PTY) LTD. All Rights Reserved.</p>
+        <p>Mkhuhlu, 1246, South Africa • Tel: <a href="tel:0727268348" class="text-white hover:text-orange-400">072 726 8348</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       OFFICIAL WHATSAPP FLOATING ICON — FIXED BOTTOM-RIGHT CORNER
+       ========================================================================== -->
+  <a
+    href="https://wa.me/27727268348?text=Hello%20BIGG%20BUFFALO%20(PTY)%20LTD.%20I%20would%20like%20to%20enquire%20about%20your%20construction%20services%20and%20request%20a%20quotation."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="WhatsApp BIGG BUFFALO (PTY) LTD"
+    class="wa-btn fixed bottom-6 right-6 z-50 w-15 h-15 sm:w-16 sm:h-16 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white flex items-center justify-center shadow-2xl transition-transform hover:scale-110"
+  >
+    <svg class="w-8 h-8 sm:w-9 sm:h-9 fill-current" viewBox="0 0 448 512" aria-hidden="true">
+      <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+    </svg>
+  </a>
+
+  <!-- ==========================================================================
+       INTERACTIVE CONTROLLER
+       ========================================================================== -->
+  <script>
+    const DIVISIONS = {
+      building: {
+        title: 'Building & Construction',
+        summary: 'Complete residential, commercial, custom home, and steel building construction.',
+        items: [
+          'Building construction', 'New building construction', 'Residential construction',
+          'Commercial building construction', 'Custom home building', 'Home additions',
+          'Accessory building construction', 'Steel building construction', 'Metal building construction'
+        ]
+      },
+      civil: {
+        title: 'Civil Engineering & Concrete',
+        summary: 'Road construction, civil consulting, foundations, drainage, and concrete works.',
+        items: [
+          'Civil engineering consulting', 'Road construction', 'Concrete construction',
+          'Concrete pouring', 'Concrete work', 'Foundation installation',
+          'Slab foundation construction', 'Foundation drainage', 'Construction site excavation'
+        ]
+      },
+      renovations: {
+        title: 'Renovations & Remodelling',
+        summary: 'High-precision interior remodelling, tiling, flooring, and refurbishment.',
+        items: [
+          'Bathroom remodelling', 'Kitchen remodelling', 'Home renovations',
+          'Refurbishment', 'Interior decorating', 'Floor fitting',
+          'Tile installation and replacement', 'Drywall installation and repair', 'Interior structural repairs'
+        ]
+      },
+      roofing: {
+        title: 'Roofing & Structural Work',
+        summary: 'Roof installations, steel framing, foundation repairs, decks, and patios.',
+        items: [
+          'Roof installation', 'Roof repairs', 'Exterior structural repairs',
+          'Steel structures', 'Foundation repairs', 'Foundation raising',
+          'Deck construction', 'Patio construction'
+        ]
+      },
+      plumbing: {
+        title: 'Plumbing & Property Maintenance',
+        summary: 'Fixture installations, waterproofing, moisture control, and general upkeep.',
+        items: [
+          'Plumbing fixture installation', 'Water fixture repairs', 'Gutter cleaning',
+          'Water and moisture control', 'Basement waterproofing', 'General repairs and maintenance'
+        ]
+      },
+      support: {
+        title: 'Specialised Construction Support',
+        summary: 'Commercial machinery rental, construction management, and structural support.',
+        items: [
+          'Commercial machinery rental', 'Construction management', 'Demolition',
+          'Furniture assembly', 'Concrete and structural support services'
+        ]
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      /* 1. Continuous 4-Photo Background Crossfade */
+      const slides = document.querySelectorAll('.ambient-slide');
+      let idx = 0;
+      setInterval(() => {
+        slides[idx].classList.remove('active');
+        idx = (idx + 1) % slides.length;
+        const next = slides[idx];
+        next.style.animation = 'none';
+        void next.offsetWidth;
+        next.style.animation = '';
+        next.classList.add('active');
+      }, 8000);
+
+      /* 2. Day / Night Theme Switcher */
+      const html = document.documentElement;
+      const themeBtn = document.getElementById('theme-btn');
+      const sun = document.getElementById('sun-icon');
+      const moon = document.getElementById('moon-icon');
+
+      function setTheme(mode) {
+        if (mode === 'light') {
+          html.classList.remove('dark');
+          sun.classList.add('hidden');
+          moon.classList.remove('hidden');
+        } else {
+          html.classList.add('dark');
+          sun.classList.remove('hidden');
+          moon.classList.add('hidden');
+        }
+        try { localStorage.setItem('bb_theme', mode); } catch (e) {}
+      }
+
+      try {
+        const saved = localStorage.getItem('bb_theme');
+        if (saved) setTheme(saved);
+      } catch (e) {}
+
+      themeBtn.addEventListener('click', () => {
+        setTheme(html.classList.contains('dark') ? 'light' : 'dark');
+      });
+
+      /* 3. Mobile Drawer */
+      const menuToggle = document.getElementById('menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      menuToggle.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+      document.querySelectorAll('.drawer-link').forEach(l => l.addEventListener('click', () => mobileDrawer.classList.add('hidden')));
+
+      /* 4. Interactive Division Spotlight Renderer */
+      const displayEl = document.getElementById('division-display');
+      const pills = document.querySelectorAll('.div-pill');
+
+      function renderDivision(key) {
+        const d = DIVISIONS[key];
+        if (!d || !displayEl) return;
+        displayEl.innerHTML = `
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-8 border-b border-current/10">
+            <div>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl">${d.title}</h3>
+              <p class="mt-2 text-sm sm:text-base opacity-75">${d.summary}</p>
+            </div>
+            <button type="button" onclick="enquireDivision('${d.title.replace(/&/g, '&amp;')}')"
+              class="shrink-0 px-6 py-3.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-xs font-semibold uppercase tracking-widest shadow-lg shadow-orange-500/20 transition-all">
+              Request Quotation for Division →
+            </button>
+          </div>
+          <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+            ${d.items.map(item => `
+              <div class="flex items-center gap-3 p-3.5 rounded-xl bg-current/[0.03] border border-current/[0.06] text-sm font-medium">
+                <span class="w-2 h-2 rounded-full bg-orange-500 shrink-0"></span>
+                <span>${item}</span>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      renderDivision('building');
+
+      pills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          pills.forEach(p => {
+            p.classList.remove('active', 'bg-orange-500', 'text-white', 'shadow-lg', 'shadow-orange-500/20');
+            p.classList.add('luxury-panel');
+          });
+          pill.classList.add('active', 'bg-orange-500', 'text-white', 'shadow-lg', 'shadow-orange-500/20');
+          pill.classList.remove('luxury-panel');
+          renderDivision(pill.dataset.div);
+        });
+      });
+
+      /* 5. FAQ Accordion */
+      document.querySelectorAll('.acc-item').forEach(item => {
+        item.querySelector('.acc-btn').addEventListener('click', () => {
+          const open = item.classList.contains('open');
+          document.querySelectorAll('.acc-item').forEach(i => i.classList.remove('open'));
+          if (!open) item.classList.add('open');
+        });
+      });
+
+      /* 6. Scroll Reveal */
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('in-view');
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+
+      /* 7. Quotation Validation & WhatsApp Handoff */
+      const form = document.getElementById('quote-form');
+      const formError = document.getElementById('form-error');
+      const formResult = document.getElementById('form-result');
+      const waLink = document.getElementById('wa-quote-link');
+      const copyBtn = document.getElementById('copy-btn');
+      let summaryText = '';
+
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+        const name = document.getElementById('qName').value.trim();
+        const company = document.getElementById('qCompany').value.trim() || 'N/A';
+        const phone = document.getElementById('qPhone').value.trim();
+        const email = document.getElementById('qEmail').value.trim();
+        const type = document.getElementById('qType').value.trim();
+        const loc = document.getElementById('qLocation').value.trim();
+        const budget = document.getElementById('qBudget').value.trim() || 'Not specified';
+        const desc = document.getElementById('qDesc').value.trim();
+
+        const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        if (!name || !phone || !emailOk || !type || !loc || !desc) {
+          formError.classList.remove('hidden');
+          return;
+        }
+        formError.classList.add('hidden');
+
+        summaryText = [
+          'Hello BIGG BUFFALO (PTY) LTD, I would like to request a quotation:',
+          `Name: ${name}`,
+          `Company: ${company}`,
+          `Phone: ${phone}`,
+          `Email: ${email}`,
+          `Service: ${type}`,
+          `Location: ${loc}`,
+          `Budget: ${budget}`,
+          `Details: ${desc}`
+        ].join('\n');
+
+        waLink.href = `https://wa.me/27727268348?text=${encodeURIComponent(summaryText)}`;
+        formResult.classList.remove('hidden');
+      });
+
+      copyBtn.addEventListener('click', () => {
+        if (!summaryText) return;
+        const ta = document.createElement('textarea');
+        ta.value = summaryText;
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          copyBtn.textContent = 'Copied ✓';
+          setTimeout(() => { copyBtn.textContent = 'Copy Summary'; }, 2000);
+        } catch (e) {}
+        document.body.removeChild(ta);
+      });
+    });
+
+    function enquireDivision(name) {
+      const sel = document.getElementById('qType');
+      const sec = document.getElementById('quotation');
+      const decoded = name.replace(/&amp;/g, '&');
+      if (sel) sel.value = decoded;
+      if (sec) sec.scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
